@@ -1,0 +1,26 @@
+body {
+    background-color: #f0f0f0;
+    text-align: center;
+}
+
+/* Heading */
+h1 {
+    margin-bottom: 30px;
+}
+
+/* Box Model */
+.box {
+    width: 300px;
+    background-color: lightblue;
+
+    /* Content ke andar space */
+    padding: 20px;
+
+    /* Border */
+    border: 5px solid black;
+
+    /* Bahar ka space */
+    margin: 50px auto;
+
+    font-size: 18px;
+}
